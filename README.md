@@ -1,0 +1,1 @@
+# gazla-kaptan-privacy
